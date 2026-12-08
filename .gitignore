@@ -1,0 +1,17 @@
+# Environment & Secrets
+.env
+*.env
+*.key
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+env/
+.venv/
+
+# Vector DB / Local Cache
+faiss_index/
+chroma_db/
+*.pkl
