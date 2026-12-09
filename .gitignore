@@ -15,3 +15,9 @@ env/
 faiss_index/
 chroma_db/
 *.pkl
+
+# Pytest cache
+.pytest_cache/
+
+# IDE settings
+.vscode/
