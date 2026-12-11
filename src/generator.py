@@ -95,4 +95,3 @@ if __name__ == "__main__":
         "Generator module is ready. Set GEMINI_API_KEY, build the vector store, "
         "then call ask_assistant('ما المقصود بمرض ألزهايمر؟')."
     )
-
